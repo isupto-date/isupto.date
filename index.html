@@ -1,1 +1,105 @@
-Hello world!
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>isupto.date — coming soon</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: #f9f7f4;
+      color: #2c2c2c;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .container {
+      max-width: 560px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background: #c8b89a;
+      border-radius: 50%;
+      margin-bottom: 2.5rem;
+      animation: pulse 2.4s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.4; transform: scale(1); }
+      50%       { opacity: 1;   transform: scale(1.25); }
+    }
+
+    h1 {
+      font-size: clamp(2rem, 6vw, 3.2rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #1a1a1a;
+      line-height: 1.15;
+    }
+
+    h1 span {
+      color: #c8b89a;
+    }
+
+    p {
+      margin-top: 1.25rem;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #666;
+    }
+
+    .divider {
+      margin: 2.5rem auto;
+      width: 40px;
+      height: 1px;
+      background: #ddd;
+    }
+
+    a.email {
+      display: inline-block;
+      font-size: 0.95rem;
+      color: #888;
+      text-decoration: none;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 2px;
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    a.email:hover {
+      color: #2c2c2c;
+      border-color: #aaa;
+    }
+
+    footer {
+      margin-top: 4rem;
+      font-size: 0.78rem;
+      color: #bbb;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="dot"></div>
+    <h1>is it up to <span>date?</span></h1>
+    <p>Something is being put together.<br>Check back soon.</p>
+    <div class="divider"></div>
+    <a class="email" href="mailto:nowit@isupto.date">nowit@isupto.date</a>
+  </div>
+  <footer>© 2026 isupto.date</footer>
+</body>
+</html>
